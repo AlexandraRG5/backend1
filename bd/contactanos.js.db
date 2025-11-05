@@ -1,0 +1,15 @@
+import Contactanos from "../models/contactanos.js"
+
+export function contactanosNuevo({nombre, edad}){
+	try{
+		const contactanosObj= new Contactanos({contactanos.nombre, contactanos.edad})
+		console.log("-------------")
+		console.log(contactanosObj)
+		console.log("-------------")
+		//const respuestaMongo=await contactanosObj.save()
+		console.log("El registro se guardo en Mongo")
+	}
+	catch(err){
+	console.log("Error"+err)
+	}
+}
